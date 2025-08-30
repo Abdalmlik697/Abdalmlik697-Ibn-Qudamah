@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>مخارج الحروف | منصة ابن قدامة</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <style>
+    body {
+      font-family: 'Cairo', sans-serif;
+    }
+  </style>
+</head>
+<body class="bg-gray-50 text-gray-800 flex flex-col min-h-screen">
+
+  <!-- رأس الصفحة -->
+  <header class="bg-white shadow-md">
+    <div class="max-w-7xl mx-auto px-4 py-4 flex justify-between items-center">
+      <div class="flex items-center space-x-4 space-x-reverse">
+         <button id="menu-btn" class="text-blue-700 text-3xl focus:outline-none">
+        ☰
+      </button>
+        <img src="شعار ابن قدامه.jpeg" alt="شعار ابن قدامة" class="h-12 w-auto">
+        <h1 class="text-xl font-bold text-blue-700">منصة التعلم ابن قدامة</h1>
+      </div>
+      <a href="#" id="user-btn" class="bg-blue-600 text-white px-4 py-2 rounded-xl hover:bg-blue-700">تسجيل الدخول</a>
+    </div>
+  </header>
+
+ <!-- القائمة الجانبية الفاخرة لجميع الشاشات -->
+<div id="sidebar" class="fixed top-0 right-0 h-full w-72 bg-gradient-to-b from-white via-gray-50 to-white shadow-2xl transform translate-x-full transition-transform duration-300 z-50 rounded-l-2xl overflow-hidden border-l-2 border-blue-100">
+  <div class="p-5 flex justify-between items-center border-b-2 border-blue-200 bg-blue-50">
+    <h2 class="text-2xl font-extrabold text-blue-700 drop-shadow">القائمة</h2>
+    <button id="close-btn" class="text-red-500 text-3xl hover:text-red-700 transition">&times;</button>
+  </div>
+  <nav class="flex flex-col p-6 space-y-2 text-lg">
+    <a href="index.html" class="flex items-center space-x-2 space-x-reverse text-blue-800 hover:bg-blue-100 rounded-xl px-4 py-3 transition duration-200">
+      
+      <span>الرئيسية</span>
+    </a>
+    <a href="tajweed.html" class="flex items-center space-x-2 space-x-reverse text-blue-800 hover:bg-blue-100 rounded-xl px-4 py-3 transition duration-200">
+      
+      <span>التجويد</span>
+    </a>
+    <a href="makharij.html" class="flex items-center space-x-2 space-x-reverse text-blue-800 hover:bg-blue-100 rounded-xl px-4 py-3 transition duration-200">
+      
+      <span>مخارج الحروف</span>
+    </a>
+    <a href="terms.html" class="flex items-center space-x-2 space-x-reverse text-blue-800 hover:bg-blue-100 rounded-xl px-4 py-3 transition duration-200">
+      
+      <span>المصطلحات</span>
+    </a>
+  </nav>
+</div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+  <!-- المحتوى الرئيسي -->
+  <main class="max-w-7xl mx-auto px-4 py-10 flex-grow">
+    <section class="mb-10 text-center">
+      <h2 class="text-3xl font-bold text-blue-800 mb-4">مخارج الحروف</h2>
+      <p class="text-gray-700 text-lg">
+        مخارج الحروف هي المواضع التي يخرج منها الحرف عند النطق، وهي أساس النطق الصحيح في التلاوة.
+      </p>
+    </section>
+
+    <!-- محتوى تعليمي -->
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+
+      <!-- المخارج العامة -->
+      <div class="bg-white shadow-md rounded-2xl p-6 relative">
+        <h3 class="text-xl font-bold text-blue-700 mb-2">المخارج العامة</h3>
+        <p class="text-gray-600 mb-3">تنقسم إلى خمسة: الجوف، الحلق، اللسان، الشفتان، والخيشوم.</p>
+        <button onclick="toggleImage('image1')" class="text-blue-600 hover:underline font-semibold">عرض التفاصيل</button>
+        <div id="image1" class="mt-4 hidden">
+          <img src="المخارج العامة.jpg" alt="المخارج العامة" class="w-full h-64 object-cover rounded-xl shadow-md">
+        </div>
+      </div>
+
+      <!-- الجوف -->
+      <div class="bg-white shadow-md rounded-2xl p-6 relative">
+        <h3 class="text-xl font-bold text-blue-700 mb-2">مخرج الجوف</h3>
+        <p class="text-gray-600 mb-3">يخرج منه حروف المد: الألف، الواو، الياء الساكنة الممدودة.</p>
+        <button onclick="toggleImage('image2')" class="text-blue-600 hover:underline font-semibold">عرض التفاصيل</button>
+        <div id="image2" class="mt-4 hidden">
+          <img src="الجوف.jpg" alt="مخرج الجوف" class="w-full h-64 object-cover rounded-xl shadow-md">
+        </div>
+      </div>
+
+      <!-- الحلق -->
+      <div class="bg-white shadow-md rounded-2xl p-6 relative">
+        <h3 class="text-xl font-bold text-blue-700 mb-2">مخرج الحلق</h3>
+        <p class="text-gray-600 mb-3">يخرج منه 6 حروف من أدناه وأوسطه وأعلاه، مثل: الهمزة، الهاء، العين.</p>
+        <button onclick="toggleImage('image3')" class="text-blue-600 hover:underline font-semibold">عرض التفاصيل</button>
+        <div id="image3" class="mt-4 hidden">
+          <img src="الحلق.jpg" alt="مخرج الحلق" class="w-full h-64 object-cover rounded-xl shadow-md">
+        </div>
+      </div>
+
+      <!-- اللسان -->
+      <div class="bg-white shadow-md rounded-2xl p-6 relative">
+        <h3 class="text-xl font-bold text-blue-700 mb-2">مخرج اللسان</h3>
+        <p class="text-gray-600 mb-3">يخرج منه أغلب الحروف، موزعة بين طرفه ووسطه وحافته.</p>
+        <button onclick="toggleImage('image4')" class="text-blue-600 hover:underline font-semibold">عرض التفاصيل</button>
+        <div id="image4" class="mt-4 hidden">
+          <img src="اللسان.jpeg" alt="مخرج اللسان" class="w-full h-64 object-cover rounded-xl shadow-md">
+        </div>
+      </div>
+
+      <!-- الشفتان -->
+      <div class="bg-white shadow-md rounded-2xl p-6 relative">
+        <h3 class="text-xl font-bold text-blue-700 mb-2">مخرج الشفتان</h3>
+        <p class="text-gray-600 mb-3">يخرج منهما: الفاء، الباء، الميم، والواو غير المدية.</p>
+        <button onclick="toggleImage('image5')" class="text-blue-600 hover:underline font-semibold">عرض التفاصيل</button>
+        <div id="image5" class="mt-4 hidden">
+          <img src="الشفتان.jpg" alt="مخرج الشفتان" class="w-full h-64 object-cover rounded-xl shadow-md">
+        </div>
+      </div>
+
+      <!-- الخيشوم -->
+      <div class="bg-white shadow-md rounded-2xl p-6 relative">
+        <h3 class="text-xl font-bold text-blue-700 mb-2">مخرج الخيشوم</h3>
+        <p class="text-gray-600 mb-3">يخرج منه صوت الغنة الملازم للنون والميم المشددتين أو المنونتين.</p>
+        <button onclick="toggleImage('image6')" class="text-blue-600 hover:underline font-semibold">عرض التفاصيل</button>
+        <div id="image6" class="mt-4 hidden">
+          <img src="الخيشوم.jpg" alt="مخرج الخيشوم" class="w-full h-64 object-cover rounded-xl shadow-md">
+        </div>
+      </div>
+
+    </div>
+
+    <!-- زر عام -->
+    <div class="text-center mt-10">
+      <a href="lessons.html" class="bg-blue-600 text-white px-6 py-3 rounded-xl hover:bg-blue-700">ابدأ التعلم الآن</a>
+    </div>
+  </main>
+
+  <!-- تذييل -->
+  <footer class="bg-white shadow-inner py-4 mt-auto text-center text-gray-500">
+    <div class="flex justify-center items-center flex-col space-y-2">
+      <img src="شعار ابن قدامه.jpeg" alt="شعار ابن قدامة" class="h-14 w-auto">
+      <p>&copy; 2025 منصة التعلم ابن قدامة - جميع الحقوق محفوظة</p>
+    </div>
+  </footer>
+
+  <!-- تغيير زر المستخدم -->
+  <script>
+    const userName = localStorage.getItem("userName");
+    const userBtn = document.getElementById("user-btn");
+    if (userName && userBtn) {
+      userBtn.textContent = userName;
+      userBtn.href = "#";
+    }
+  </script>
+
+  <!-- عرض الصور عند الضغط -->
+  <script>
+    function toggleImage(id) {
+      const img = document.getElementById(id);
+      img.classList.toggle('hidden');
+    }
+  </script>
+
+  <script>
+    const menuBtn = document.getElementById("menu-btn");
+    const sidebar = document.getElementById("sidebar");
+    const closeBtn = document.getElementById("close-btn");
+    const overlay = document.getElementById("overlay");
+
+    menuBtn.addEventListener("click", () => {
+      sidebar.classList.remove("translate-x-full");
+      overlay.classList.remove("hidden");
+    });
+
+    closeBtn.addEventListener("click", () => {
+      sidebar.classList.add("translate-x-full");
+      overlay.classList.add("hidden");
+    });
+
+    overlay.addEventListener("click", () => {
+      sidebar.classList.add("translate-x-full");
+      overlay.classList.add("hidden");
+    });
+  </script>
+
+
+</body>
+</html>
